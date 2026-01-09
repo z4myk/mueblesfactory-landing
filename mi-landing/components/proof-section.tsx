@@ -54,7 +54,7 @@ export function ProofSection() {
             ))}
           </div>
 
-         <div className="mt-16 text-center">
+      <div className="mt-16 w-full flex justify-center">
   <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8 bg-card p-6 md:p-8 rounded-2xl shadow-lg">
     
     <div className="text-center">
@@ -62,16 +62,16 @@ export function ProofSection() {
       <p className="text-sm text-muted-foreground">Clientes activos</p>
     </div>
 
-  
-    <div className="w-full h-px md:w-px md:h-12 bg-border" />
+    <div className="hidden md:block w-px h-12 bg-border" />
+    <div className="block md:hidden w-full h-px bg-border" />
 
     <div className="text-center">
       <p className="text-3xl md:text-4xl font-bold text-primary">4.9/5</p>
       <p className="text-sm text-muted-foreground">Calificación promedio</p>
     </div>
 
-
-    <div className="w-full h-px md:w-px md:h-12 bg-border" />
+    <div className="hidden md:block w-px h-12 bg-border" />
+    <div className="block md:hidden w-full h-px bg-border" />
 
     <div className="text-center">
       <p className="text-3xl md:text-4xl font-bold text-primary">98%</p>
@@ -80,6 +80,7 @@ export function ProofSection() {
 
   </div>
 </div>
+
 
         </div>
       </div>
